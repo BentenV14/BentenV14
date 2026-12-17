@@ -61,21 +61,6 @@ public class Benten : Developer
   <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black" />
 </p>
 
-<details>
-<summary><b>🧩 Practices I work with</b></summary>
-<br/>
-
-| | |
-|---|---|
-| 🔌 REST API design | 🔐 Authentication & authorisation |
-| 🏗️ Layered architecture | 🧪 Unit & integration testing |
-| 🗄️ Database design & migrations | 🚀 CI/CD with GitHub Actions |
-| 🌍 Multilingual applications | ♿ SEO & accessibility |
-
-</details>
-
----
-
 ## 📊 GitHub stats
 
 <p align="center">
