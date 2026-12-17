@@ -32,10 +32,8 @@ public class Benten : Developer
 ```
 
 - 🎓 Currently studying **Applied Computer Science** at **HOGENT** (Ghent)
-- 💼 Former **full-stack intern at ESKIDOOS**, where I took [hondenrassen.club](https://hondenrassen.club) from an empty repository to a live site
+- 💼 Former **full-stack intern at ESKIDOOS**
 - 🎮 Full-stack developer on **Lotus Roleplay**, a Dutch GTA V roleplay community on FiveM
-- 🛠️ I like writing my own SCSS and TypeScript instead of reaching for a framework by default
-- 🌱 Currently exploring **React** and **Laravel**
 
 ---
 
