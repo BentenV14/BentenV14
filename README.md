@@ -24,7 +24,6 @@ public class Benten : Developer
 {
     public string Role      => "Full-stack developer";
     public string Location  => "Beernem, Belgium 🇧🇪";
-    public string Studying  => "Bachelor Applied Computer Science @ HOGENT";
     public string Graduated => "Associate Degree Programming @ Howest";
     public string[] Speaks  => ["Dutch", "English", "French"];
     public string Motto     => "From idea to interface.";
