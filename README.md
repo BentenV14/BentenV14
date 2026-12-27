@@ -5,13 +5,13 @@
 
 <p align="center">
   <a href="https://bentenvermeersch.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=6366F1&center=true&vCenter=true&width=600&lines=Full-stack+developer;C%23+%26+ASP.NET+Core+%E2%80%A2+TypeScript+%E2%80%A2+PHP;Building+things+from+an+empty+repo+to+live" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=6366F1&center=true&vCenter=true&width=600&lines=Junior+.NET+developer;C%23+%26+ASP.NET+Core+%E2%80%A2+TypeScript+%E2%80%A2+PHP;Building+things+from+an+empty+repo+to+live" alt="Typing intro" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://bentenvermeersch.dev"><img src="https://img.shields.io/badge/Portfolio-bentenvermeersch.dev-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/benten-vermeersch-9265701b1"><img src="https://img.shields.io/badge/LinkedIn-Benten%20Vermeersch-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/benten-vermeersch"><img src="https://img.shields.io/badge/LinkedIn-Benten%20Vermeersch-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:bentenvermeersch@outlook.com"><img src="https://img.shields.io/badge/Email-Contact%20me-0f172a?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -22,7 +22,7 @@
 ```csharp
 public class Benten : Developer
 {
-    public string Role      => "Full-stack developer";
+    public string Role      => "Junior .NET developer";
     public string Location  => "Beernem, Belgium 🇧🇪";
     public string Graduated => "Associate Degree Programming @ Howest";
     public string[] Speaks  => ["Dutch", "English", "French"];
