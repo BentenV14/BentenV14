@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://bentenvermeersch.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=6366F1&center=true&vCenter=true&width=600&lines=Full-stack+developer;C%23+%26+ASP.NET+Core+%E2%80%A2+TypeScript+%E2%80%A2+PHP;Applied+Computer+Science+%40+HOGENT;Building+things+from+an+empty+repo+to+live" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=6366F1&center=true&vCenter=true&width=600&lines=Full-stack+developer;C%23+%26+ASP.NET+Core+%E2%80%A2+TypeScript+%E2%80%A2+PHP;Building+things+from+an+empty+repo+to+live" alt="Typing intro" />
   </a>
 </p>
 
@@ -30,7 +30,6 @@ public class Benten : Developer
 }
 ```
 
-- 🎓 Currently studying **Applied Computer Science** at **HOGENT** (Ghent)
 - 💼 Former **full-stack intern at ESKIDOOS**
 - 🎮 Full-stack developer on **Lotus Roleplay**, a Dutch GTA V roleplay community on FiveM
 
